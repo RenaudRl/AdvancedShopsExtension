@@ -95,7 +95,7 @@
 
 Shops Extension configuration is managed via TypeWriter's manifest system.
 
-**Requirements**: Typewriter `0.9.0-beta-177` on Paper, and the GUI extension (`renaud:GuiAndDialogs`,
+**Requirements**: Typewriter `0.9.0-beta-178` on Paper, and the GUI extension (`renaud:GuiAndDialogs`,
 [OmniGUI](https://github.com/RenaudRl/Typewriter-OmniGUIExtension)). Vault (economy) and
 PlaceholderAPI are used when present.
 

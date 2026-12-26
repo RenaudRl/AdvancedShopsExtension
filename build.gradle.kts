@@ -44,7 +44,7 @@ dependencies {
 }
 
 group = "btc.renaud"
-version = "1.13"
+version = "1.14"
 
 typewriter {
     namespace = "btcrenaud"
@@ -58,7 +58,7 @@ typewriter {
             buy/sell toggles per item, configurable refresh rates, promotions, price trends,
             transaction history, categories, and persistent storage via artifact.
         """.trimIndent()
-        engineVersion = "0.9.0-beta-177"
+        engineVersion = "0.9.0-beta-178"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
         paper()
 
